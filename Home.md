@@ -24,10 +24,15 @@ VTKFortran (Lib_VTK_IO) library is necessary for compiling and getting VTK files
 The only version I have tested with listLBM is VTKFortran-1.1.0, therefore, I recommend users to do the same.  Simply download the library on your Linux system, in its directory, run  
 `make`  
 Because listLBM is currently run only in serial mode, ensure you compile the VTKFortran without OpenMP and MPI (their value is equal to “no” in the makefile). These are the default settings when I have downloaded the version 1.1.0. The compiler I have used is GFortran 5.4.1 which is used for compiling listLBM as well. After successfully compiling VTKFortran, do these file-copies  
-`SomePath/VTKFortran-1.1.0/mod/lib_vtk_io.mod  =>   SomePath/listLBM/extlib`
-`SomePath/VTKFortran-1.1.0/obj/ir_precision.o      =>   SomePath/listLBM/extlib`
-`SomePath/VTKFortran-1.1.0/obj/lib_base64.o        =>   SomePath/listLBM/extlib`
+
+`SomePath/VTKFortran-1.1.0/mod/lib_vtk_io.mod  =>   SomePath/listLBM/extlib`  
+
+`SomePath/VTKFortran-1.1.0/obj/ir_precision.o      =>   SomePath/listLBM/extlib`  
+
+`SomePath/VTKFortran-1.1.0/obj/lib_base64.o        =>   SomePath/listLBM/extlib`  
+
 `SomePath/VTKFortran-1.1.0/obj/lib_vtk_io.o         =>   SomePath/listLBM/extlib`  
+
 This process should be done just once on a specific machine. But remember if you change the operating system, change your compiler, or even upgrade the compiler, these files must be made again. The existence of these files is necessary for a successful compilation of listLBM.  
 
 ### 2.2	Compiling listLBM  
@@ -36,11 +41,15 @@ The code is compiled with the aid of CMake as explained below. Ensure you have a
 
 1) You should choose the desired example. Examples are all placed in the SomePath/listLBM/examples directory and divided into 2D and 3D.  Pick one, for instance, _shanchen_. Open `SomePath/listLBM/CmakeLists.txt` file, and set example path generally like this:  
 
-`set(example_path ../examples/PathOfExample/main.f90)`
-for instance, for the 3D shanchen case:
-`set(example_path ../examples/3d/shanchen/main.f90)`
-Define the project name specific to the example like:
-`set (project_name shanchen)`   
+`set(example_path ../examples/PathOfExample/main.f90)`  
+
+for instance, for the 3D shanchen case:  
+
+`set(example_path ../examples/3d/shanchen/main.f90)`  
+
+Define the project name specific to the example like:  
+
+`set (project_name shanchen)`    
 
 Save and close SomePath/listLBM/CmakeLists.txt file.  
 
