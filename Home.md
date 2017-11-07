@@ -39,7 +39,7 @@ This process should be done just once on a specific machine. But remember if you
 
 The code is compiled with the aid of CMake as explained below. Ensure you have added, VTKFortran library before compiling (see section ‎2.1).  
 
-1) You should choose the desired example. Examples are all placed in the SomePath/listLBM/examples directory and divided into 2D and 3D.  Pick one, for instance, _shanchen_. Open `SomePath/listLBM/CmakeLists.txt` file, and set example path generally like this:  
+a) You should choose the desired example. Examples are all placed in the SomePath/listLBM/examples directory and divided into 2D and 3D.  Pick one, for instance, _shanchen_. Open `SomePath/listLBM/CmakeLists.txt` file, and set example path generally like this:  
 
 `set(example_path ../examples/PathOfExample/main.f90)`  
 
@@ -53,15 +53,15 @@ Define the project name specific to the example like:
 
 Save and close SomePath/listLBM/CmakeLists.txt file.  
 
-2) Create a directory inside the listLBM directory, with a name specific to the example, for instance, build_shanchen.  
+b) Create a directory inside the listLBM directory, with a name specific to the example, for instance, build_shanchen.  
 
-3) Open terminal, go into the directory you have made in step 2 and run command  
+c) Open terminal, go into the directory you have made in step 2 and run command  
 
 `cmake ..`  
 
 `make`  
 
-4) Run the example  
+d) Run the example  
 
 `./shanchen`  
 
