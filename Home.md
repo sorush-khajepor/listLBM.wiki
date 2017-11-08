@@ -66,9 +66,12 @@ d) Run the example
 `./shanchen`  
 
 The VTK files are created and put in the _vtk_ directory, for instance, `SomePath/listLBM/build_shanchen/vtk`.
-Open the VTK files with ParaView software. If you want to make another example, start with step 1. In this, way each compiled example has its own directory. You can set the build type in terminal as:
-`cmake -DCMAKE_BUILD_TYPE=Debug ..`
-`cmake -DCMAKE_BUILD_TYPE=Release ..`
+Open the VTK files with ParaView software. If you want to make another example, start with step 1. In this, way each compiled example has its own directory. You can set the build type in terminal as:  
+
+`cmake -DCMAKE_BUILD_TYPE=Debug ..`  
+
+`cmake -DCMAKE_BUILD_TYPE=Release ..`  
+
 Otherwise `Release `is the default build type. For information about compiler flags, refer to `SomePath/listLBM/CmakeLists.txt` file.  
 
 ### 2.3 	Editing an example  
