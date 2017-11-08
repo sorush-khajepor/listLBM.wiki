@@ -55,7 +55,7 @@ Save and close SomePath/listLBM/CmakeLists.txt file.
 
 b) Create a directory inside the listLBM directory, with a name specific to the example, for instance, build_shanchen.  
 
-c) Open terminal, go into the directory you have made in step 2 and run command  
+c) Open terminal, go into the directory you have made in step (b) and run command  
 
 `cmake ..`  
 
@@ -66,7 +66,7 @@ d) Run the example
 `./shanchen`  
 
 The VTK files are created and put in the _vtk_ directory, for instance, `SomePath/listLBM/build_shanchen/vtk`.
-Open the VTK files with ParaView software. If you want to make another example, start with step 1. In this, way each compiled example has its own directory. You can set the build type in terminal as:  
+Open the VTK files with ParaView software. If you want to make another example, start with step (a). In this, way each compiled example has its own directory. You can set the build type in terminal as:  
 
 `cmake -DCMAKE_BUILD_TYPE=Debug ..`  
 
