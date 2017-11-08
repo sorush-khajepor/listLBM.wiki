@@ -21,7 +21,7 @@ VTKFortran (Lib_VTK_IO) library is necessary for compiling and getting VTK files
 
 `https://github.com/szaghi/VTKFortran/wiki/Download`
 
-The only version I have tested with listLBM is VTKFortran-1.1.0, therefore, I recommend users to do the same.  Simply download the library on your Linux system, in its directory, run  
+The only version I have tested with listLBM is VTKFortran-1.1.0, therefore, I recommend users to do the same.  Simply download the library on your Linux system, in the terminal from within its directory, run  
 `make`  
 Because listLBM is currently run only in serial mode, ensure you compile the VTKFortran without OpenMP and MPI (their value is equal to “no” in the makefile). These are the default settings when I have downloaded the version 1.1.0. The compiler I have used is GFortran 5.4.1 which is used for compiling listLBM as well. After successfully compiling VTKFortran, do these file-copies  
 
